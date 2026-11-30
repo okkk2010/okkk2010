@@ -1,51 +1,83 @@
-<div align= "center">
-    <img src="https://capsule-render.vercel.app/api?type=soft&color=auto&height=120&text=Hello!&animation=&fontColor=ffffff&fontSize=60" />
-    </div>
-    <div style="text-align: left;"> 
-    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;">  </h2>  
-    <div style="font-weight: 700; font-size: 15px; text-align: left; color: #c9d1d9;">  </div> 
-    </div>
-    <div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> 🛠️ Tech Stacks </h2> <br> 
-    <div style="margin: ; text-align: left;" "text-align: left;"> <img src="https://img.shields.io/badge/Amazon S3-569A31?style=flat-square&logo=Amazon S3&logoColor=white">
-          <img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=Android&logoColor=white">
-          <img src="https://img.shields.io/badge/Amazon AWS-232F3E?style=flat-square&logo=Amazon AWS&logoColor=white">
-          <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=CSS3&logoColor=white">
-          <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=Discord&logoColor=white">
-          <br/><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=Docker&logoColor=white">
-          <img src="https://img.shields.io/badge/Eslint-4B32C3?style=flat-square&logo=Eslint&logoColor=white">
-          <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=Figma&logoColor=white">
-          <img src="https://img.shields.io/badge/GitHub Pages-222222?style=flat-square&logo=GitHub Pages&logoColor=white">
-          <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=Git&logoColor=white">
-          <br/><img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=HTML5&logoColor=white">
-          <img src="https://img.shields.io/badge/Github-181717?style=flat-square&logo=Github&logoColor=white">
-          <img src="https://img.shields.io/badge/Heroku-430098?style=flat-square&logo=Heroku&logoColor=white">
-          <img src="https://img.shields.io/badge/IOS-000000?style=flat-square&logo=IOS&logoColor=white">
-          <img src="https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jQuery&logoColor=white">
-          <br/><img src="https://img.shields.io/badge/Java-007396?style=flat-square&logo=Java&logoColor=white">
-          <img src="https://img.shields.io/badge/Javascript-F7DF1E?style=flat-square&logo=Javascript&logoColor=white">
-          <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=MySQL&logoColor=white">
-          <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=Next.js&logoColor=white">
-          <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=Node.js&logoColor=white">
-          <br/><img src="https://img.shields.io/badge/Notion-000000?style=flat-square&logo=Notion&logoColor=white">
-          <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=Prisma&logoColor=white">
-          <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=Python&logoColor=white">
-          <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=white">
-          <img src="https://img.shields.io/badge/Spring Boot-6DB33F?style=flat-square&logo=Spring Boot&logoColor=white">
-          <br/><img src="https://img.shields.io/badge/Tailwind CSS-06B6D4?style=flat-square&logo=Tailwind CSS&logoColor=white">
-          <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=Vercel&logoColor=white">
-          </div>
-    </div>
-    <div style="text-align: left;">
-    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> 🧑‍💻 Contact me </h2> <br> 
-    <div style="text-align: left;"> <a href=mailto:dacheeco0322@gmail.com> <img src="https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=Gmail&logoColor=white&link=mailto:dacheeco0322@gmail.com"> </a>
-          </div>  <br> 
-    <div style="text-align: left;">  </div> 
-    </div>
-    <div style="text-align: left;"> 
-    <h2 style="border-bottom: 1px solid #21262d; color: #c9d1d9;"> 🏅 Stats </h2> <div style="text-align: left;"> 
-        ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=okkk2010&show_icons=true&theme=swift)
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jongmin&layout=compact&bg_color=180,000000,&title_color=000000&text_color=000000"
-          /> </div> 
-    </div>
-    
+<!-- 대괄호 안의 문구와 PROJECT_REPO, example.com 주소를 내 정보로 바꿔 주세요. -->
+
+<h1 align="center">안녕하세요, okkk2010입니다 👋</h1>
+<p align="center"><strong>[직무 또는 관심 분야]</strong></p>
+<p align="center">[어떤 문제에 관심이 있고 무엇을 만들고 싶은지 한 문장으로 소개해 주세요.]</p>
+
+## 📊 GitHub 활동
+
+![okkk2010의 GitHub 활동 통계. 받은 스타, 최근 1년 커밋, 이슈, 등급](https://github-stats-extended.vercel.app/api?username=okkk2010&theme=swift&show_icons=true&hide=prs,contribs&custom_title=okkk2010%27s%20GitHub%20Stats)
+
+## 💻 언어별 사용 비중
+
+![okkk2010의 공개 저장소 언어별 사용 비중](https://github-stats-extended.vercel.app/api/top-langs/?username=okkk2010&theme=swift&layout=compact)
+
+공개 저장소에서 언어별 코드 용량을 집계한 비율이에요.
+
+## 🌱 요즘 하고 있는 일
+
+- **만들고 있어요** · [진행 중인 프로젝트와 해결하려는 문제]
+- **배우고 있어요** · [공부 중인 기술과 적용해 보고 싶은 곳]
+
+## 🛠 기술 스택
+
+### 게임 개발
+
+![C#](https://img.shields.io/badge/C%23-6334A3?style=flat-square)
+![Unity](https://img.shields.io/badge/Unity-202020?style=flat-square&logo=unity&logoColor=white)
+
+### 웹 개발
+
+![React](https://img.shields.io/badge/React-165B70?style=flat-square&logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-3F7039?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-303030?style=flat-square&logo=express&logoColor=white)
+
+### 앱 개발
+
+![Java](https://img.shields.io/badge/Java-A5382A?style=flat-square)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-1C6A50?style=flat-square&logo=androidstudio&logoColor=white)
+
+### 서버 개발
+
+![Node.js](https://img.shields.io/badge/Node.js-3F7039?style=flat-square&logo=nodedotjs&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-39722D?style=flat-square&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-00756E?style=flat-square&logo=fastapi&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-252525?style=flat-square&logo=linux&logoColor=FCC624)
+
+### 데이터베이스
+
+![MySQL](https://img.shields.io/badge/MySQL-245D7C?style=flat-square&logo=mysql&logoColor=white)
+
+### 기타 도구
+
+![Docker](https://img.shields.io/badge/Docker-1267AA?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-467628?style=flat-square)
+![Heroku](https://img.shields.io/badge/Heroku-430098?style=flat-square)
+![Git](https://img.shields.io/badge/Git-A63E2B?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-A83B25?style=flat-square&logo=figma&logoColor=white)
+
+### AI 에이전트
+
+![Codex](https://img.shields.io/badge/Codex-303542?style=flat-square)
+![Claude Code](https://img.shields.io/badge/Claude%20Code-A84931?style=flat-square&logo=claudecode&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-3D57B1?style=flat-square&logo=googlegemini&logoColor=white)
+
+## 📌 대표 프로젝트
+
+### [프로젝트 이름 1](https://github.com/okkk2010/PROJECT_REPO_1)
+
+[프로젝트가 해결하는 문제와 직접 맡은 일을 한두 문장으로 적어 주세요.]
+
+**사용 기술** · [기술 A] · [기술 B]
+
+### [프로젝트 이름 2](https://github.com/okkk2010/PROJECT_REPO_2)
+
+[프로젝트의 주요 기능이나 구현하면서 개선한 점을 적어 주세요.]
+
+**사용 기술** · [기술 A] · [기술 B]
+
+## ✉️ 연락처
+
+[이메일](mailto:hello@example.com) · [블로그 또는 포트폴리오](https://example.com)
