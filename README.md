@@ -1,8 +1,8 @@
-[<!-- 대괄호 안의 문구와 PROJECT_REPO, example.com 주소를 내 정보로 바꿔 주세요. -->
+<!-- 대괄호 안의 문구와 PROJECT_REPO, example.com 주소를 내 정보로 바꿔 주세요. -->
 
-<h1 align="center">안녕하세요, 개발자 김종민입니다!</h1>
+<h1 align="center">안녕하세요, okkk2010입니다 👋</h1>
 <p align="center"><strong>[직무 또는 관심 분야]</strong></p>
-<p align="center">게임 개발 및 풀스택 공부 중입니다!</p>
+<p align="center">[어떤 문제에 관심이 있고 무엇을 만들고 싶은지 한 문장으로 소개해 주세요.]</p>
 
 ## 📊 GitHub 활동
 
@@ -66,19 +66,41 @@
 
 ## 📌 대표 프로젝트
 
-### [프로젝트 이름 1](https://github.com/okkk2010/PROJECT_REPO_1)
+### [라즈베리파이 온디바이스 기반 Yolo 2-Stage 결함 탐지](https://github.com/okkk2010/PROJECT_REPO_1)
 
-[프로젝트가 해결하는 문제와 직접 맡은 일을 한두 문장으로 적어 주세요.]
+여러 전자기기에 사용되는 PCB 기판을 점검하는 AOI 기기를 대신하여 저렴한 금액으로 
 
-**사용 기술** · [기술 A] · [기술 B]
+[프로젝트에서 YOLO로 처리한 대상과 그 결과를 활용한 기능을 한두 문장으로 적어 주세요.]
 
-### [프로젝트 이름 2](https://github.com/okkk2010/PROJECT_REPO_2)
+- **사용 모델** · `YOLO v8 nano` ([실제 적용 작업, 예: 객체 탐지])
+- **사용 기술**
+Frentend : React, Node.js, Express.js
+Backend : Spring boot, Restful api
+DB : MySQL
+Edge : Raspberry Pi 5 16GB, Python, Fast api
+Tool : Docker
 
-[프로젝트의 주요 기능이나 구현하면서 개선한 점을 적어 주세요.]
+### [온디바이스 기반 사진 검색 앱](https://github.com/okkk2010/PROJECT_REPO_2)
 
-**사용 기술** · [기술 A] · [기술 B]
+스마트폰 속 사진을 간단한 단어들의 조합으로 검색하여 원 하앱는 사진을 쉽게 찾을 수 있도록 하는 앱
+
+**사용 모델**
+
+- `SigLIP 2` · 이미지·텍스트 인코더 ([프로젝트에서의 활용 방식])
+- `YuNet` · 얼굴 검출
+- `SFace` · 얼굴 유사도 비교에 쓰이는 특징 벡터 추출
+
+**사용 기술**
+Frentend : 
+Backend : Android studio, 
+DB : Room, SQLite
+
 
 ## ✉️ 연락처
 
 [이메일](mailto:hello@example.com) · [블로그 또는 포트폴리오](https://example.com)
-](https://play.google.com/store/apps/dev?id=5860748511985142456)
+
+## 게임 개발 블로그, google play 주소
+
+[블로그](https://blog.naver.com/smsg_game)
+[Google Play](https://play.google.com/store/apps/dev?id=5860748511985142456)
