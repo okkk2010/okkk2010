@@ -1,4 +1,4 @@
-<!-- 대괄호 안의 문구와 PROJECT_REPO, example.com 주소를 내 정보로 바꿔 주세요. -->
+[<!-- 대괄호 안의 문구와 PROJECT_REPO, example.com 주소를 내 정보로 바꿔 주세요. -->
 
 <h1 align="center">안녕하세요, 개발자 김종민입니다!</h1>
 <p align="center"><strong>[직무 또는 관심 분야]</strong></p>
@@ -81,3 +81,4 @@
 ## ✉️ 연락처
 
 [이메일](mailto:hello@example.com) · [블로그 또는 포트폴리오](https://example.com)
+](https://play.google.com/store/apps/dev?id=5860748511985142456)
