@@ -74,11 +74,11 @@
 
 - **사용 모델** · `YOLO v8 nano` ([실제 적용 작업, 예: 객체 탐지])
 - **사용 기술**
-Frentend : React, Node.js, Express.js
-Backend : Spring boot, Restful api
-DB : MySQL
-Edge : Raspberry Pi 5 16GB, Python, Fast api
-Tool : Docker
+- `Frentend` : React, Node.js, Express.js
+- `Backend` : Spring boot, Restful api
+- `DB` : MySQL
+- `Edge` : Raspberry Pi 5 16GB, Python, Fast api
+- `Tool` : Docker
 
 ### [온디바이스 기반 사진 검색 앱](https://github.com/okkk2010/PROJECT_REPO_2)
 
@@ -91,9 +91,9 @@ Tool : Docker
 - `SFace` · 얼굴 유사도 비교에 쓰이는 특징 벡터 추출
 
 **사용 기술**
-Frentend : 
-Backend : Android studio, 
-DB : Room, SQLite
+- `Frentend` : 
+- `Backend` : Android studio, 
+- `DB` : Room, SQLite
 
 
 ## ✉️ 연락처
