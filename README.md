@@ -1,8 +1,8 @@
 <!-- 대괄호 안의 문구와 PROJECT_REPO, example.com 주소를 내 정보로 바꿔 주세요. -->
 
-<h1 align="center">안녕하세요, okkk2010입니다 👋</h1>
+<h1 align="center">안녕하세요, 개발자 김종민입니다!</h1>
 <p align="center"><strong>[직무 또는 관심 분야]</strong></p>
-<p align="center">[어떤 문제에 관심이 있고 무엇을 만들고 싶은지 한 문장으로 소개해 주세요.]</p>
+<p align="center">게임 개발 및 풀스택 공부 중입니다!</p>
 
 ## 📊 GitHub 활동
 
